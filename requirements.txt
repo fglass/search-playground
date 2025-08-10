@@ -1,0 +1,4 @@
+ipykernel
+pandas
+sentence-transformers[train]
+usearch
